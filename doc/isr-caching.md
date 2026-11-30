@@ -35,7 +35,7 @@ return client.fetch<QueryResponse>(query, qParams, {
 
 1. Set `SANITY_REVALIDATE_SECRET` in `.env.local` and in Vercel env vars (any random string).
 2. In Sanity → Project → API → Webhooks, add a webhook:
-   - URL: `https://fhcb-preprod.vercel.app/api/sanity/revalidate`
+   - URL: `https://fhcb-seven.vercel.app/api/sanity/revalidate`
    - Trigger: on Create/Update/Delete, all document types (or scope to the types listed in `FANOUT_TAGS`/used as tags)
    - Secret: same value as `SANITY_REVALIDATE_SECRET`
    - Payload: default (must include `_type`)

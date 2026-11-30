@@ -1,7 +1,7 @@
 import {LaunchIcon} from '@sanity/icons'
 import type {DocumentActionComponent} from 'sanity'
 
-const remoteURL = 'https://fhcb-preprod.vercel.app'
+const remoteURL = 'https://fhcb-seven.vercel.app'
 const localURL = 'http://localhost:3000'
 export const SITE_URL = window.location.hostname === 'localhost' ? localURL : remoteURL
 

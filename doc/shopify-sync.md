@@ -57,12 +57,12 @@ Admin-triggered batch sync. Fetches all products from Shopify and updates their 
 # Test with 5 products
 curl -X POST \
   -H "Authorization: Bearer $SHOPIFY_WEBHOOK_SECRET" \
-  "https://fhcb-preprod.vercel.app/api/shopify/sync/products?length=5"
+  "https://fhcb-seven.vercel.app/api/shopify/sync/products?length=5"
 
 # Full go-live import
 curl -X POST \
   -H "Authorization: Bearer $SHOPIFY_WEBHOOK_SECRET" \
-  "https://fhcb-preprod.vercel.app/api/shopify/sync/products?upsert=true"
+  "https://fhcb-seven.vercel.app/api/shopify/sync/products?upsert=true"
 ```
 
 ---

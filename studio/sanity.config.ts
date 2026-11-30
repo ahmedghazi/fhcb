@@ -15,7 +15,7 @@ import {CustomDetails} from './src/components/CustomDetails'
 import {resolveProductionUrlAction} from './src/actions/resolveProductionUrlAction'
 import resolveProductionUrl from './src/actions/resolveProductionUrl'
 
-const remoteURL = 'https://fhcb-preprod.vercel.app'
+const remoteURL = 'https://fhcb-seven.vercel.app'
 const localURL = 'http://localhost:3000'
 const previewURL = window.location.hostname === 'localhost' ? localURL : remoteURL
 const plugins = [
