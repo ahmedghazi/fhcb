@@ -33,18 +33,20 @@ const ModuleFormUI = ({ input }: Props) => {
       return;
     }
     setData((pre) => ({ ...pre, [key]: val }));
+    setStatus("idle");
   };
   const _onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setStatus("sending");
-    console.log(selectedSubjectTitle);
+    console.log(selectedSubject);
     console.log(data);
+    // return;
     try {
       const res = await fetch("/api/contact-form", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          to: selectedSubject?.to,
+          to: selectedSubject?.to + ",hello@ahmedghazi.com",
           subject: selectedSubjectTitle,
           data,
         }),
