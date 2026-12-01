@@ -24,9 +24,8 @@ const ModuleSliderArtistUI = ({ input, limit = 10 }: Props) => {
   // console.log(artist);
   // start with the original (server-rendered) order, already capped to `limit`, to avoid a
   // hydration mismatch, then shuffle (and re-cap) client-side after mount
-  const [shuffledItems, setShuffledItems] = useState(items?.slice(0, limit));
-  const shuffledItemsWithoutArtist = items?.filter(
-    (item: any) => item.artist?._id !== artist?._id,
+  const [shuffledItems, setShuffledItems] = useState<PostTypes[]>(
+    items?.slice(0, limit) ?? [],
   );
   useEffect(() => {
     if (!items) return;
@@ -43,14 +42,14 @@ const ModuleSliderArtistUI = ({ input, limit = 10 }: Props) => {
             <h2 className='module__title c-h1_5'>{_localizeField(title)}</h2>
           </div>
         )}
-        {shuffledItemsWithoutArtist && (
+        {shuffledItems.length > 0 && (
           <SlickSlider
             settings={{
               infinite: true,
               // centerMode: true,
               variableWidth: true,
             }}>
-            {shuffledItemsWithoutArtist.map(
+            {shuffledItems.map(
               (item: PostTypes, index: number) => (
                 <div key={`${item && item._id}-${index}`}>
                   <CardType input={item} context='slider' />

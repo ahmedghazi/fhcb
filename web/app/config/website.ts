@@ -4,7 +4,8 @@ const website = {
   titleAlt: "FHCB",
   description: "Fondation Henri Cartier-Bresson",
   headline: "",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://fhcb-seven.vercel.app",
+  url:
+    process.env.NEXT_PUBLIC_SITE_URL || "https://www.henricartierbresson.org",
   image:
     "https://cdn.sanity.io/images/e07ih8cz/production/51ccb6e4efe71b9f6061378a8f9d1e9527d32ed9-312x154.svg",
   ogLanguage: "fr_FR",
@@ -19,7 +20,11 @@ const website = {
   instagram: "",
   twitter: "",
   facebook: "",
-  googleAnalyticsID: process.env.NEXT_PUBLIC_GA_ID || "G-52484966",
+  // GA4 measurement ID (G-XXXXXXXXXX, Admin → Data streams → Web), not the
+  // numeric property ID. Anything else is ignored so gtag is never loaded broken.
+  googleAnalyticsID: /^G-[A-Z0-9]{6,}$/.test(process.env.NEXT_PUBLIC_GA_ID ?? "")
+    ? process.env.NEXT_PUBLIC_GA_ID!
+    : "",
 
   skipNavId: "reach-skip-nav",
 };

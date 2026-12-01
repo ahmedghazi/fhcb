@@ -233,6 +233,7 @@ export const cardRefArticle = `
     _id,
     title,
     subTitle,
+    description,
     slug,
     imageCover{
       ${imageAsset}

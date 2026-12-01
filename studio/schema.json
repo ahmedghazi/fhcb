@@ -6198,6 +6198,14 @@
         },
         "optional": true
       },
+      "description": {
+        "type": "objectAttribute",
+        "value": {
+          "type": "inline",
+          "name": "localeText"
+        },
+        "optional": true
+      },
       "imageCover": {
         "type": "objectAttribute",
         "value": {

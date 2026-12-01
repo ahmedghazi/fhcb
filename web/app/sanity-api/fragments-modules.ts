@@ -207,19 +207,9 @@ export const sliderArtistUI = `
       slug
     },
     "items": *[
-      _id != ^._id &&
       !(_id in path("drafts.**")) &&
-      (
-        (
-          _type in ["feuilletage", "imageImages", "serieThematique", "conversation"] &&
-          references(^.artist._ref)
-        )
-        ||
-        (
-          _type == "artist" &&
-          _id == ^.artist._ref
-        )
-      )
+      _type in ["feuilletage", "imageImages", "serieThematique", "conversation"] &&
+      references(^.artist._ref)
     ] | order(dates[0].du asc)[0...20] {
       ${cardTypes}
     },

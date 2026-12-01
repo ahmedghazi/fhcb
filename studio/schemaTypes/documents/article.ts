@@ -49,6 +49,13 @@ export default defineType({
       group: 'editorial',
     }),
     defineField({
+      name: 'description',
+      title: 'Description',
+      description: "Description visible sour l'image en pied de carte",
+      type: 'localeText',
+      group: 'editorial',
+    }),
+    defineField({
       name: 'imageCover',
       type: 'image',
       title: 'Image de couverture',

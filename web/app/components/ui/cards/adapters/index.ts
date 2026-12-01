@@ -413,7 +413,7 @@ export function articleToCard(
   input: ArticleExpanded,
   size: "sm" | "md" | "lg",
 ): CardBaseProps {
-  const { _type, title, subTitle, imageCover, tags } = input;
+  const { _type, title, subTitle, description, imageCover, tags } = input;
   const isLandscape =
     (imageCover?.asset?.metadata?.dimensions?.width ?? 0) >
     (imageCover?.asset?.metadata?.dimensions?.height ?? 0);
@@ -425,6 +425,7 @@ export function articleToCard(
     tags: toTags(tags),
     title: (_localizeField(title) as string) || "",
     subTitle: (_localizeField(subTitle) as string) || "",
+    description: (_localizeField(description) as string) || "",
     actions: [
       {
         label: _localizeText("readTheArticle") as string,
