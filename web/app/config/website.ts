@@ -22,9 +22,11 @@ const website = {
   facebook: "",
   // GA4 measurement ID (G-XXXXXXXXXX, Admin → Data streams → Web), not the
   // numeric property ID. Anything else is ignored so gtag is never loaded broken.
-  googleAnalyticsID: /^G-[A-Z0-9]{6,}$/.test(process.env.NEXT_PUBLIC_GA_ID ?? "")
+  googleAnalyticsID: /^G-[A-Z0-9]{6,}$/.test(
+    process.env.NEXT_PUBLIC_GA_ID ?? "",
+  )
     ? process.env.NEXT_PUBLIC_GA_ID!
-    : "",
+    : "G-88TX2RRVP0",
 
   skipNavId: "reach-skip-nav",
 };
