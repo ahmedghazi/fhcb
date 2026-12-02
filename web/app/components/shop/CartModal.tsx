@@ -15,8 +15,8 @@ const CartModal = () => {
 
   const handleCheckout = () => {
     // http://localhost:3000/shopify/confirmation?status=success
-    router.push("http://localhost:3000/shopify/confirmation?status=success");
-    return;
+    // router.push("http://localhost:3000/shopify/confirmation?status=success");
+    // return;
 
     if (!items.length || !SHOPIFY_DOMAIN) return;
     const cartPath = items
