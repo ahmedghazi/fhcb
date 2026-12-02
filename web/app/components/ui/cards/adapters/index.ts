@@ -170,7 +170,6 @@ export function exhibitionToCard(
       type: "linkExternal",
     });
   }
-  console.log({ tags });
   return {
     _type: input._type,
     layout,
