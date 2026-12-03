@@ -2,6 +2,7 @@ import Link from "next/link";
 import { getSettings } from "./sanity-api/sanity-queries";
 import { LocaleBlockContent } from "./sanity-api/types/sanity.types";
 import Text from "./components/ui/Text";
+import NotFoundSuggestions from "./components/NotFoundSuggestions";
 
 async function NotFoundPage() {
   const settings = await getSettings();
@@ -20,6 +21,7 @@ async function NotFoundPage() {
             </div>
           </>
         )}
+        <NotFoundSuggestions />
       </div>
     </div>
   );

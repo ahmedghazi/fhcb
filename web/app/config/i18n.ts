@@ -38,6 +38,7 @@ const i18n = {
     futurExhibition: "Exposition à venir",
     search: "Rechercher",
     mostSearched: "Recherches fréquentes",
+    maybeLookingFor: "Vous cherchiez peut-être",
     noResults:
       "Aucun résultat pour cette recherche. Essayez avec un autre terme.",
     allRightsReserved: "Tous droits réservés",
@@ -202,6 +203,7 @@ const i18n = {
     futurExhibition: "Futur exhibition",
     search: "Search",
     mostSearched: "Most searched",
+    maybeLookingFor: "Were you looking for",
     noResults: "No results for this search. Please try another search term.",
     allRightsReserved: "All rights reserved",
     contactTeam: "Contact the team",
