@@ -31,7 +31,7 @@ const ModuleNewsletterUI = ({ input }: Props) => {
                 <p className='module__subtitle'>{localizedSubtitle}</p>
               )}
             </div>
-            <div className='footer'>
+            <div className='footer hidden-sm'>
               {/* {newsletterUrl && (
                 <a
                   href={newsletterUrl}
@@ -57,6 +57,20 @@ const ModuleNewsletterUI = ({ input }: Props) => {
               />
             </div>
           )}
+
+          <div className='footer sm-only'>
+            {/* {newsletterUrl && (
+                <a
+                  href={newsletterUrl}
+                  className='module__cta btn'
+                  target='_blank'
+                  rel='noopener noreferrer'>
+                  {localizedTitle || "Newsletter"}
+                </a>
+              )} */}
+            {cta?.internal && <BtnCta input={cta.internal} />}
+            {cta?.external && <BtnCtaExternal input={cta.external} />}
+          </div>
         </div>
       </div>
     </section>

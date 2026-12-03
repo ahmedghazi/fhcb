@@ -124,6 +124,9 @@
 @mixin promo-image {
   .module__image {
     max-width: 50%;
+    @media all and (max-width: variables.$md) {
+      max-width: unset;
+    }
     figure {
       position: relative;
       &.figure--is-landscape img {
@@ -132,8 +135,10 @@
       }
       &.figure--with-caption {
         figcaption {
-          position: absolute;
-          right: 0;
+          @media all and (min-width: variables.$md) {
+            position: absolute;
+            right: 0;
+          }
         }
       }
     }
