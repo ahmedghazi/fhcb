@@ -132,12 +132,15 @@ export async function POST(req: Request) {
 
   try {
     const result = await syncProduct(shopifyId);
-    await sendDebugEmail({ shopifyId, payload, success: true, ...result }).catch(console.error);
+    // await sendDebugEmail({ shopifyId, payload, success: true, ...result }).catch(console.error);
   } catch (err) {
     console.error(`[shopify-sync] product-id sync failed (${shopifyId}):`, err);
-    await sendDebugEmail({ shopifyId, payload, success: false, error: err }).catch(
-      console.error,
-    );
+    await sendDebugEmail({
+      shopifyId,
+      payload,
+      success: false,
+      error: err,
+    }).catch(console.error);
     return new Response("Sync failed", { status: 500 });
   }
 
