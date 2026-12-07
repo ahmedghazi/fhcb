@@ -209,6 +209,7 @@ const ContentProduct = ({ input }: Props) => {
                       asset={imageCover.asset}
                       width={2000}
                       sizes='800px'
+                      darkroom={false}
                     />
                   </div>
                 )}

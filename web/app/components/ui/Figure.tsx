@@ -14,6 +14,7 @@ type Props = {
   author?: string;
   copyright?: string;
   sizes?: string;
+  darkroom?: boolean;
 };
 
 const Figure = ({
@@ -24,6 +25,7 @@ const Figure = ({
   author,
   copyright,
   sizes = "100vw",
+  darkroom = true,
 }: Props) => {
   const isLandscape =
     asset?.metadata?.dimensions?.width > asset?.metadata?.dimensions?.height;
@@ -60,21 +62,39 @@ const Figure = ({
         !isLandscape && "figure--is-portrait",
         withCaption && "figure--with-caption",
       )}>
-      <ImageDarkroom
-        duration={200}
-        src={urlFor(asset, width)}
-        width={asset?.metadata?.dimensions?.width || width}
-        height={asset?.metadata?.dimensions?.height || width}
-        alt={alt || ""}
-        sizes={sizes}
-        style={{
-          width: "100%",
-          height: "auto",
-          aspectRatio: `${asset?.metadata?.dimensions?.width} / ${asset?.metadata?.dimensions?.height}`,
-        }}
-        // placeholder={asset?.metadata?.lqip ? "blur" : "empty"}
-        blurDataURL={asset?.metadata?.lqip}
-      />
+      {darkroom && (
+        <ImageDarkroom
+          duration={200}
+          src={urlFor(asset, width)}
+          width={asset?.metadata?.dimensions?.width || width}
+          height={asset?.metadata?.dimensions?.height || width}
+          alt={alt || ""}
+          sizes={sizes}
+          style={{
+            width: "100%",
+            height: "auto",
+            aspectRatio: `${asset?.metadata?.dimensions?.width} / ${asset?.metadata?.dimensions?.height}`,
+          }}
+          // placeholder={asset?.metadata?.lqip ? "blur" : "empty"}
+          blurDataURL={asset?.metadata?.lqip}
+        />
+      )}
+      {!darkroom && (
+        <Image
+          src={urlFor(asset, width)}
+          width={asset?.metadata?.dimensions?.width || width}
+          height={asset?.metadata?.dimensions?.height || width}
+          alt={alt || ""}
+          sizes={sizes}
+          style={{
+            width: "100%",
+            height: "auto",
+            aspectRatio: `${asset?.metadata?.dimensions?.width} / ${asset?.metadata?.dimensions?.height}`,
+          }}
+          // placeholder={asset?.metadata?.lqip ? "blur" : "empty"}
+          blurDataURL={asset?.metadata?.lqip}
+        />
+      )}
       {withCaption && (
         <figcaption>
           {author && (

@@ -22,8 +22,10 @@
     }
 
     .featured-cards-grid {
-      display: flex;
-      flex-direction: column;
+      // display: flex;
+      // flex-direction: column;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
       gap: var(--spacing-gutter);
 
       &__secondary {
@@ -34,15 +36,23 @@
     }
 
     @media all and (max-width: variables.$md) {
+      .featured-cards-grid {
+        grid-template-columns: 1fr;
+      }
+
       .featured-cards-grid,
       .featured-cards-grid__secondary {
         gap: var(--spacing-sm);
+      }
+      .card__body {
+        height: auto;
       }
     }
     @media all and (min-width: variables.$md) {
       .featured-cards-grid {
         display: grid;
         grid-template-columns: 1fr 1fr;
+        /* 1/3 */
         // grid-template-columns: 1fr 2fr;
       }
     }

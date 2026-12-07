@@ -33,6 +33,7 @@ const CardExhibitionFeatured = forwardRef<HTMLDivElement, Props>(
         style={{
           backgroundColor: (color as any)?.hex || "var(--color-bleu)",
           gridColumn: isTube ? "span 2" : "span 1",
+          // gridColumn: "span-1",
           ...style,
         }}
         className={clsx(
