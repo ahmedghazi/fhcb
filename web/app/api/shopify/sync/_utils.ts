@@ -487,8 +487,10 @@ export async function buildProductFields(
           ],
         }
       : {}),
+    // La variante "Default Title" (produit sans options) est conservée : c'est son
+    // ID qui sert au lien panier /cart/<variantId>:<qty>. Le front la masque
+    // (cf. isSimpleProduct dans lib/utils).
     variants: base.variants.edges
-      .filter(({ node: v }: any) => v.title !== "Default Title")
       .map(({ node: v }: any) => ({
         _type: "productVariant",
         _key: v.id.split("/").pop(),

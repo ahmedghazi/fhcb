@@ -43,6 +43,7 @@ import {
   _isPast,
   _isPastByDates,
   artistsToString,
+  isSimpleProduct as _isSimpleProduct,
 } from "@/app/lib/utils";
 import { usePathname } from "next/navigation";
 import EmbedVideo from "../../EmbedVideo";
@@ -262,7 +263,7 @@ export function productToCard(
   if (size === "md") {
     layout = imagePortrait ? "row" : "col";
   }
-  const isSimpleProduct = !variants || variants.length === 0;
+  const isSimpleProduct = _isSimpleProduct(variants);
   // const isProductVariable = languages && languages?.length > 1;
   const isOutOfStock = totalInventory === 0;
 

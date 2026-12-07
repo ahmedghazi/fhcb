@@ -68,7 +68,7 @@ const ContentProduct = ({ input }: Props) => {
   return (
     <div className='content content--product'>
       <div className='container-fluid'>
-        <div className='grid md:grid-cols-4 gap-gutter mb-lg items-start-'>
+        <div className='grid grid-cols-1 md:grid-cols-4 gap-gutter mb-lg items-start-'>
           <div className='header'>
             <div className='md:sticky'>
               <div>

@@ -10,7 +10,7 @@ import {
   _localizeField,
   _localizeText,
 } from "@/app/sanity-api/utils";
-import { artistsToString } from "@/app/lib/utils";
+import { artistsToString, isSimpleProduct as _isSimpleProduct } from "@/app/lib/utils";
 import clsx from "clsx";
 import React, { useEffect, useState } from "react";
 import VariantsList from "./VariantsList";
@@ -21,15 +21,20 @@ type Props = {
 
 const BtnAddToCart = ({ input }: Props) => {
   const { addToCart } = useCart();
-  const { imageCover, title, price, shopifyId, variants } = input;
-  const isSimpleProduct = !variants || variants.length === 0;
+  const { imageCover, title, price, variants } = input;
+  const isSimpleProduct = _isSimpleProduct(variants);
   const localizedTitle = (_localizeField(title) as string) || "";
   const [variant, setVariant] = useState<ProductVariant | null>(null);
 
   const _handleAddToCart = () => {
     const activeVariant = isSimpleProduct ? variants?.[0] : variant;
-    const variantId = activeVariant?.shopifyVariantId || shopifyId;
-    if (!variantId) return;
+    // Pas de repli sur l'ID produit : Shopify n'accepte que des IDs de variante
+    // dans /cart/… (sinon 410 au checkout).
+    const variantId = activeVariant?.shopifyVariantId;
+    if (!variantId) {
+      console.error("[cart] aucune variante Shopify pour", input.slug?.current);
+      return;
+    }
     addToCart({
       id: variantId.split("/").pop()!,
       title: localizedTitle,

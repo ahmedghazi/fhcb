@@ -1,0 +1,2057 @@
+[
+  {
+    "source": "/billetterie-actuellement-indisponible",
+    "destination": "/infos-pratiques",
+    "permanent": true
+  },
+  {
+    "source": "/image-images-3-rahaab-allana",
+    "destination": "/image-images/camp-de-refugies-kurukshetra-d-henri-cartier-bresson-par-rahaab-allana",
+    "permanent": true
+  },
+  {
+    "source": "/test-shop",
+    "destination": "/librairie",
+    "permanent": true
+  },
+  {
+    "source": "/agnele-ferrere",
+    "destination": "/angele-ferrere",
+    "permanent": true
+  },
+  {
+    "source": "/prix-et-bourses/prix-henri-cartier-bresson-livre-de-photographie-autoedite",
+    "destination": "/prix-henri-cartier-bresson-du-livre-de-photographie-autoedite",
+    "permanent": true
+  },
+  {
+    "source": "/pratique/les-abonnements-annuel",
+    "destination": "/tarifs-et-abonnements",
+    "permanent": true
+  },
+  {
+    "source": "/prix-et-bourses/prix-henri-cartier-bresson-daide-a-creation",
+    "destination": "/prix-henri-cartier-bresson-d-aide-a-la-creation",
+    "permanent": true
+  },
+  {
+    "source": "/prix-et-bourses/bourse-de-recherche-curatoriale-martine-franck",
+    "destination": "/bourse-de-recherche-curatoriale-martine-franck",
+    "permanent": true
+  },
+  {
+    "source": "/prix-et-bourses",
+    "destination": "/prix-and-bourses",
+    "permanent": true
+  },
+  {
+    "source": "/pratique/visites-du-samedi",
+    "destination": "/programme/visites-commentees",
+    "permanent": true
+  },
+  {
+    "source": "/pratique/visites-de-groupe",
+    "destination": "/visites-de-groupe",
+    "permanent": true
+  },
+  {
+    "source": "/toutes-les-publications",
+    "destination": "/librairie",
+    "permanent": true
+  },
+  {
+    "source": "/laureats",
+    "destination": "/prix-and-bourses",
+    "permanent": true
+  },
+  {
+    "source": "/martine-franck/filmographie",
+    "destination": "/filmographie-frm",
+    "permanent": true
+  },
+  {
+    "source": "/martine-franck/expographie",
+    "destination": "/expographie-frm",
+    "permanent": true
+  },
+  {
+    "source": "/martine-franck/bibliographie-2",
+    "destination": "/bibliographie-frm",
+    "permanent": true
+  },
+  {
+    "source": "/martine-franck/biographie",
+    "destination": "/chronologie-frm",
+    "permanent": true
+  },
+  {
+    "source": "/hcb/collections",
+    "destination": "/collection",
+    "permanent": true
+  },
+  {
+    "source": "/hcb/filmographie",
+    "destination": "/filmographie-hcb",
+    "permanent": true
+  },
+  {
+    "source": "/hcb/expographie",
+    "destination": "/expographie-hcb",
+    "permanent": true
+  },
+  {
+    "source": "/hcb/bibliographie",
+    "destination": "/bibliographie-hcb",
+    "permanent": true
+  },
+  {
+    "source": "/hcb/biographie",
+    "destination": "/chronologie-hcb",
+    "permanent": true
+  },
+  {
+    "source": "/fondation/tirages",
+    "destination": "/collection",
+    "permanent": true
+  },
+  {
+    "source": "/fondation/partenaires-mecenes",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/fondation/magnum",
+    "destination": "/histoire",
+    "permanent": true
+  },
+  {
+    "source": "/fondation/conseil-dadministration",
+    "destination": "/gouvernance",
+    "permanent": true
+  },
+  {
+    "source": "/fondation/equipe",
+    "destination": "/equipe",
+    "permanent": true
+  },
+  {
+    "source": "/fondation/lieu",
+    "destination": "/lieu",
+    "permanent": true
+  },
+  {
+    "source": "/fondation/collection",
+    "destination": "/collection",
+    "permanent": true
+  },
+  {
+    "source": "/pratique",
+    "destination": "/infos-pratiques",
+    "permanent": true
+  },
+  {
+    "source": "/actualites",
+    "destination": "/toutes-les-ressources",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres",
+    "destination": "/programme/evenements",
+    "permanent": true
+  },
+  {
+    "source": "/expositions",
+    "destination": "/programme/expositions-en-cours",
+    "permanent": true
+  },
+  {
+    "source": "/hcb",
+    "destination": "/henri-cartier-bresson",
+    "permanent": true
+  },
+  {
+    "source": "/fondation",
+    "destination": "/histoire",
+    "permanent": true
+  },
+  {
+    "source": "/credits",
+    "destination": "/mentions-legales",
+    "permanent": true
+  },
+  {
+    "source": "/presse",
+    "destination": "/espace-presse",
+    "permanent": true
+  },
+  {
+    "source": "/legal",
+    "destination": "/mentions-legales",
+    "permanent": true
+  },
+  {
+    "source": "/faq",
+    "destination": "/infos-pratiques",
+    "permanent": true
+  },
+  {
+    "source": "/bandeau/billetterie-off",
+    "destination": "/",
+    "permanent": true
+  },
+  {
+    "source": "/bandeau/1er-novembre",
+    "destination": "/",
+    "permanent": true
+  },
+  {
+    "source": "/bandeau/10721",
+    "destination": "/",
+    "permanent": true
+  },
+  {
+    "source": "/bandeau/fermeture-exceptionnelle",
+    "destination": "/",
+    "permanent": true
+  },
+  {
+    "source": "/bandeau/inscription-nl",
+    "destination": "/",
+    "permanent": true
+  },
+  {
+    "source": "/slider/martine-franck-images-presse-luttes-feministes",
+    "destination": "/exhibition/images-presse-et-luttes-feministes",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/prochaine-exposition-a-fondation-martine-franck-images-presse-luttes-feministes",
+    "destination": "/exhibition/images-presse-et-luttes-feministes",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/susan-meiselas-nicaragua-histoire-memoire",
+    "destination": "/exhibition/nicaragua-histoire-memoire",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/image-images-24-couronnement-de-georges-vi-adrien-genoudet",
+    "destination": "/image-images/couronnement-du-roi-georges-vi-1937-d-henri-cartier-bresson",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/partner-offer-with-the-maison-de-culture-japon-a-paris",
+    "destination": "/article/offre-partenaire-avec-la-maison-de-la-culture-du-japon",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/nuit-blanche",
+    "destination": "/article/nuit-blanche",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/prochaine-exposition-a-fondation-nuits-balneaires-eboro",
+    "destination": "/exhibition/eboro",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/prochaine-exposition-a-fondation-daido-moriyama",
+    "destination": "/artist/daido-moriyama",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/image-images-23-pelerinage-gitans-ilsen-about",
+    "destination": "/image-images/pelerinage-des-gitans-avec-ilsen-about",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/image-images-22-bibliotheque-enfants-de-martine-franck-racontee-clement-cheroux",
+    "destination": "/image-images/bibliotheque-pour-enfants-1965-de-martine-franck",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/francois-de-ricqles-nouveau-president-de-fondation-henri-cartier-bresson",
+    "destination": "/article/francois-de-ricqles-nouveau-president-de-la-fondation-henri-cartier-bresson",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/prochaine-exposition-a-fondation-romain-bernini-voyages-a-giphantie",
+    "destination": "/exhibition/voyages-a-giphantie",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/image-images-19-prison-de-leesburg-lea-thouin",
+    "destination": "/image-images/prison-de-leesburg-1975-de-henri-cartier-bresson",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/image-images-18-carnaval-de-bale-de-martine-franck-anne-lacoste",
+    "destination": "/image-images/carnaval-de-bale-1975-de-martine-franck",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/trois-artistes-internationaux-recompenses-gala-2025-de-fondation-henri-cartier-bresson",
+    "destination": "/article/trois-artistes-internationaux-recompenses-au-gala-2025-de-la-fondation-henri-cartier-bresson",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/prochaine-exposition-a-fondation-henri-cartier-bresson-francois-xavier-gbre-radio-ballast",
+    "destination": "/exhibition/radio-ballast",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/prochaine-exposition-a-fondation-henri-cartier-bresson-sibylle-bergemann-monument",
+    "destination": "/exhibition/le-monument",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/image-images-16-metiers-femmes-helene-giannecchini",
+    "destination": "/image-images/des-metiers-et-des-femmes-1991-de-martine-franck",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/angele-ferrere-1ere-laureate-de-bourse-de-recherche-curatoriale-martine-franck",
+    "destination": "/article/angele-ferrere-1ere-laureate-de-la-bourse-de-recherche-curatoriale-martine-franck",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/image-images-15-oradour-glane-sarah-farmer",
+    "destination": "/image-images/oradour-sur-glane-1944-d-henri-cartier-bresson",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/nuit-blanche-2025",
+    "destination": "/article/nuit-blanche",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/prix-henri-cartier-bresson-daide-a-creation",
+    "destination": "/article/tarrah-krajnak-laureate-du-prix-henri-cartier-bresson-d-aide-a-la-creation-2025",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/bourse-de-recherche-curatoriale-martine-franck",
+    "destination": "/article/angele-ferrere-1ere-laureate-de-la-bourse-de-recherche-curatoriale-martine-franck",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/image-image-13-diseuse-de-bonne-aventure-marcelline-delbecq",
+    "destination": "/image-images/diseuse-de-bonne-aventure-de-henri-cartier-bresson",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/prochaine-exposition-a-fondation-henri-cartier-bresson-richard-avedon-in-the-american-west",
+    "destination": "/exhibition/in-the-american-west",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/prochaine-exposition-a-fondation-henri-cartier-bresson-marjaana-kella-lenvers-portrait",
+    "destination": "/exhibition/l-envers-du-portrait",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/palmares-dartistes-internationaux-recompenses-gala-2024-de-fondation-henri-cartier-bresson",
+    "destination": "/article/un-palmares-d-artistes-internationaux-recompenses-au-gala-2024-de-la-fondation-henri-cartier",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/prochaine-exposition-a-fondation-henri-cartier-bresson-raymond-meeks-the-inhabitants",
+    "destination": "/exhibition/the-inhabitants",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/prochaine-exposition-a-fondation-henri-cartier-bresson-mame-diarra-niang-remember-to-forget",
+    "destination": "/exhibition/remember-to-forget",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/nuit-blanche-2024",
+    "destination": "/article/nuit-blanche",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/prochaine-exposition-a-fondation-henri-cartier-bresson-stephen-shore",
+    "destination": "/exhibition/vehiculaire-and-vernaculaire",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/image-images-6-pauline-vermare",
+    "destination": "/image-images/tory-island-ireland-1995-avec-pauline-vermare",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/image-images-4-taous-dahmani",
+    "destination": "/image-images/teheran-1979-de-martine-franck-par-taous-dahmani",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/image-images-3-rahaab-allana",
+    "destination": "/image-images/camp-de-refugies-kurukshetra-d-henri-cartier-bresson-par-rahaab-allana",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/image-images-1-derriere-gare-saint-lazare-de-henri-cartier-bresson-clement-cheroux",
+    "destination": "/image-images/derriere-la-gare-saint-lazare-1932-d-henri-cartier-bresson",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/karim-kal-laureat-prix-hcb-2023",
+    "destination": "/article/karim-kal-laureat-du-prix-hcb-2023",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/clement-cheroux-nouveau-directeur-de-fondation-henri-cartier-bresson",
+    "destination": "/event/visite-avec-le-commissaire-clement-cheroux",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/john-coplans-vie-formes-point-jour-a-cherboug-cotentin",
+    "destination": "/exhibition/la-vie-des-formes",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/raymond-meeks-laureat-dimmersion-2021",
+    "destination": "/article/raymond-meeks-sixieme-laureat-du-programme-immersion",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/carolyn-drake-laureate-prix-hcb-2021",
+    "destination": "/article/carolyn-drake-laureate-du-prix-hcb-2021",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/henri-cartier-bresson-grand-jeu-a-bnf",
+    "destination": "/publications/henri-cartier-bresson-le-grand-jeu",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/vasantha-yoganantha-laureat-dimmersion-2019",
+    "destination": "/exhibition/mystery-street",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/week-end-images-mots",
+    "destination": "/event/bold-2025",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/mathieu-pernot-laureat-prix-hcb-2019",
+    "destination": "/article/mathieu-pernot-laureat-du-prix-hcb-2019",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/serge-toubiana-nouveau-president-de-fondation-hcb",
+    "destination": "/article/francois-de-ricqles-nouveau-president-de-la-fondation-henri-cartier-bresson",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/les-europeens",
+    "destination": "/exhibition/les-europeens",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/claude-iverne-laureat-du-prix-hcb-2015",
+    "destination": "/article/claude-iverne-laureat-du-prix-hcb-2015",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/exposition-pieter-hugo-conference-de-presse",
+    "destination": "/exhibition/kin",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/montage-de-lexposition-pieter-hugo-kin",
+    "destination": "/exhibition/kin",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/signature-william-eggleston",
+    "destination": "/exhibition/from-black-and-white-to-color",
+    "permanent": true
+  },
+  {
+    "source": "/actualites/emmet-gowin-montage",
+    "destination": "/exhibition/une-retrospective",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/feuilletage-24%ef%bd%9cpia-paulina-guilmoth-at-night-gardens-grow",
+    "destination": "/feuilletage/at-night-gardens-grow",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/nicaragua-regards-revolution",
+    "destination": "/event/nicaragua-regards-sur-une-revolution",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/feuilletage-22%ef%bd%9cmixedness-is-my-mythology-de-farren-van-wyk",
+    "destination": "/feuilletage/mixedness-is-my-mythology",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/feuilletage-21-eboro-de-nuits-balneaires",
+    "destination": "/feuilletage/eboro-de-nuits-balneaires",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/feuilletage-20-summertime-de-mark-steinmetz",
+    "destination": "/feuilletage/summertime",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/feuilletage-19-ballet-de-alexey-brodovitch-raconte-nina-holland",
+    "destination": "/feuilletage/ballet",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/bold-week-end-livre-de-photographie-autoedite-2",
+    "destination": "/event/bold-2025",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/visite-exceptionnelle-de-lexposition-sibylle-bergemann-monument-commissaire",
+    "destination": "/conversation/sibylle-bergemann-le-monument",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/feuilletage-15-radio-ballast-francois-xavier-gbre",
+    "destination": "/feuilletage/radio-ballast",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/feuilletage-14-ripples-in-the-pond-bharat-sikka",
+    "destination": "/feuilletage/ripples-in-the-pond",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/feuilletage-13-dimma-brume-mist-jh-engstrom",
+    "destination": "/feuilletage/dimma-brume-mist-de-jh-engstroem",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/faire-parler-paysage-photographie-geopolitique",
+    "destination": "/conversation/la-place-des-images-3-comment-faire-parler-un-paysage-photographie-et-geopolitique",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/feuilletage-12-blinked-myself-awake-bieke-depoorter",
+    "destination": "/feuilletage/blinked-myself-awake",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/feuilletage-11-i-am-notyour-mother-hady-barry",
+    "destination": "/feuilletage/i-am-not-your-mother",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/feuilletage-10-remember-to-forget-mame-diarra-niang",
+    "destination": "/feuilletage/remember-to-forget",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/feuilletage-9-king-queen-knave-gregory-halpern",
+    "destination": "/feuilletage/king-queen-knave",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/feuilletage-8-chambre-207-jean-michel-andre",
+    "destination": "/feuilletage/chambre-207",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/feuilletage-7-gong-co-christian-patterson",
+    "destination": "/feuilletage/gong-co",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/feuilletage-6-images-a-sauvette-racontee-clement-cheroux",
+    "destination": "/event/visite-avec-le-commissaire-clement-cheroux",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/grand-entretien-stephen-shore",
+    "destination": "/conversation/grand-entretien-avec-stephen-shore",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/visite-avec-le-commissaire",
+    "destination": "/event/visite-avec-le-commissaire-clement-cheroux",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/feuilletage-5-rahim-fortune",
+    "destination": "/feuilletage/hardtack",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/place-images-2-critiquer-societe-spectacle-devenir-complice",
+    "destination": "/conversation/la-place-des-images",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/visite-commissaire-expositions-3",
+    "destination": "/event/visite-avec-le-commissaire-clement-cheroux",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/feuilletage-4-alessandra-sanguinetti-guillermina-aranciaga-belinda-stutz",
+    "destination": "/feuilletage/the-adventures-of-guille-and-belinda",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/photo-velo-histoire-croisee",
+    "destination": "/conversation/la-place-des-images-1-or-photo-and-velo-une-histoire-croisee",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/visite-carolyn-drake",
+    "destination": "/artist/carolyn-drake",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/feuilletage-3-raymond-meeks-george-weld",
+    "destination": "/feuilletage/the-inhabitants",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/feuilletage-2-carolyn-drake",
+    "destination": "/feuilletage/men-untitled",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/nuit-blanche-2023",
+    "destination": "/article/nuit-blanche",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/visite-commissaire-expositions-2",
+    "destination": "/event/visite-avec-le-commissaire-clement-cheroux",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/paul-strand-ghana",
+    "destination": "/conversation/paul-strand-pourquoi-le-ghana",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/rencontre-raymond-depardon",
+    "destination": "/artist/raymond-depardon",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/rencontre-martin-parr",
+    "destination": "/artist/martin-parr",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/visite-martin-parr",
+    "destination": "/artist/martin-parr",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/visite-mathieu-pernot-de-lexposition-ruine-de-demeure",
+    "destination": "/conversation/mathieu-pernot-la-ruine-de-sa-demeure",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/conference-john-coplans-relations-corps",
+    "destination": "/conversation/john-coplans-les-relations-du-corps",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/rencontre-regarde-atget",
+    "destination": "/conversation/comment-je-regarde-atget",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/conference-eugene-atget-place-photographe",
+    "destination": "/conversation/eugene-atget-ou-la-place-du-photographe",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/conference-voir-paris-revoir-paris",
+    "destination": "/conversation/voir-paris-revoir-paris",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/week-end-images-mots",
+    "destination": "/event/bold-2025",
+    "permanent": true
+  },
+  {
+    "source": "/rencontres/josef-koudelka",
+    "destination": "/artist/josef-koudelka",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/martine-franck-2",
+    "destination": "/martine-franck",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/susan-meiselas",
+    "destination": "/exhibition/nicaragua-histoire-memoire",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/daido-moriyama",
+    "destination": "/exhibition/lettres-d-amour-a-la-photographie",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/nuits-balneaires",
+    "destination": "/exhibition/eboro",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/romain-bernini",
+    "destination": "/exhibition/voyages-a-giphantie",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/henri-cartier-bresson-2",
+    "destination": "/henri-cartier-bresson",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/francois-xavier-gbre",
+    "destination": "/exhibition/radio-ballast",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/sibylle-bergemann",
+    "destination": "/exhibition/le-monument",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/richard-avedon-in-the-american-west",
+    "destination": "/exhibition/in-the-american-west",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/karim-kal",
+    "destination": "/exhibition/mons-ferratus",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/marjaana-kella",
+    "destination": "/exhibition/l-envers-du-portrait",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/raymond-meeks",
+    "destination": "/exhibition/the-inhabitants",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/mame-diarra-niang",
+    "destination": "/exhibition/remember-to-forget",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/stephen-shore",
+    "destination": "/exhibition/vehiculaire-and-vernaculaire",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/alessandra-sanguinetti",
+    "destination": "/exhibition/les-aventures-de-guille-et-belinda",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/weegee",
+    "destination": "/exhibition/autopsie-du-spectacle",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/ruth-orkin",
+    "destination": "/exhibition/bike-trip-usa-1939",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/carolyn-drake",
+    "destination": "/exhibition/men-untitled",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/henri-cartier-bresson-couronnement",
+    "destination": "/exhibition/l-autre-couronnement",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/vasantha-yogananthan",
+    "destination": "/exhibition/mystery-street",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/paul-strand-ou-lequilibre-des-forces",
+    "destination": "/exhibition/l-equilibre-des-forces",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/henri-cartier-bresson-helen-levitt-mexico",
+    "destination": "/exhibition/mexico",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/jan-groover",
+    "destination": "/exhibition/laboratoire-des-formes",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/henri-cartier-bresson-martin-parr",
+    "destination": "/exhibition/reconciliation",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/henri-cartier-bresson-paysage",
+    "destination": "/exhibition/l-experience-du-paysage",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/mathieu-pernot",
+    "destination": "/exhibition/la-ruine-de-sa-demeure",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/john-coplans",
+    "destination": "/exhibition/la-vie-des-formes",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/eugene-atget",
+    "destination": "/exhibition/voir-paris",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/sergio-larrain",
+    "destination": "/artist/sergio-larrain",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/gregory-halpern",
+    "destination": "/exhibition/soleil-cou-coupe",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/marie-bovo",
+    "destination": "/exhibition/nocturnes",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/martine-franck-face-a-face",
+    "destination": "/exhibition/face-a-face",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/henri-cartier-bresson-chine-1948-1949-1958",
+    "destination": "/exhibition/chine-or-1948-1949-or-1958",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/wright-morris-lessence-visible",
+    "destination": "/exhibition/l-essence-du-visible",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/henri-cartier-bresson-peregrination-europe-1930-1933",
+    "destination": "/exhibition/peregrination-europe-1930-1933",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/henri-cartier-bresson-france-1926-1938",
+    "destination": "/exhibition/en-france-1926-1938",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/guy-tillim-museum-of-the-revolution",
+    "destination": "/exhibition/museum-of-the-revolution",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/martine-franck",
+    "destination": "/martine-franck",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/robert-adams",
+    "destination": "/exhibition/our-lives-and-our-children",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/raymond-depardon",
+    "destination": "/exhibition/traverser",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/henri-cartier-bresson-images-a-la-sauvette",
+    "destination": "/exhibition/images-a-la-sauvette",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/louis-faurer",
+    "destination": "/exhibition/louis-faurer-retrospective",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/francesca-woodman",
+    "destination": "/exhibition/on-being-an-angel",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/ugo-mulas",
+    "destination": "/exhibition/la-photographie",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/jeff-wall",
+    "destination": "/exhibition/smaller-pictures",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/patrick-faigenbaum",
+    "destination": "/exhibition/kolkata-calcutta",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/pieter-hugo",
+    "destination": "/exhibition/kin",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/manuel-alvarez-bravo-henri-cartier-bresson-et-walker-evans",
+    "destination": "/exhibition/documentary-and-anti-graphic-photographs",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/henri-cartier-bresson-alberto-giacometti",
+    "destination": "/exhibition/une-communaute-de-regards",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/henri-cartier-bresson-3",
+    "destination": "/henri-cartier-bresson",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/joan-colom",
+    "destination": "/exhibition/les-gens-du-raval",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/bill-brandt",
+    "destination": "/exhibition/bill-brandt-retrospective",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/inge-morath",
+    "destination": "/exhibition/hommage-a-inge-morath",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/les-choix-dhenri-cartier-bresson",
+    "destination": "/exhibition/les-choix-d-henri-cartier-bresson",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/henri-cartier-bresson",
+    "destination": "/henri-cartier-bresson",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/helen-levitt",
+    "destination": "/exhibition/mexico",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/henri-cartier-bresson-walker-evans-2",
+    "destination": "/artist/walker-evans",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/saul-steinberg",
+    "destination": "/exhibition/illuminations",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/david-goldblatt-laureat-du-prix-hcb-2009",
+    "destination": "/exhibition/tj-1948-2010",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/bruce-davidson-2",
+    "destination": "/exhibition/time-of-change-et-100th-street",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/sergio-larrain-2",
+    "destination": "/artist/sergio-larrain",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/larry-towel",
+    "destination": "/exhibition/no-man-s-land",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/saul-leiter",
+    "destination": "/exhibition/saul-leiter-retrospective",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/harry-callahan",
+    "destination": "/exhibition/variations",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/guido-guidi-2",
+    "destination": "/exhibition/veramente",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/fazal-sheikh",
+    "destination": "/artist/fazal-sheikh",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/william-eggleston",
+    "destination": "/exhibition/from-black-and-white-to-color",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/guy-tillim",
+    "destination": "/artist/guy-tillim",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/jim-goldberg",
+    "destination": "/exhibition/open-see",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/august-sander",
+    "destination": "/exhibition/voir-observer-et-penser",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/robert-doisneau",
+    "destination": "/exhibition/du-metier-a-l-oeuvre",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/irving-penn",
+    "destination": "/exhibition/les-petits-metiers",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/mitch-epstein",
+    "destination": "/exhibition/american-power",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/lewis-hine",
+    "destination": "/exhibition/lewis-hine-retrospective",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/paul-strand",
+    "destination": "/exhibition/l-equilibre-des-forces",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/moi-wer",
+    "destination": "/exhibition/110-photographies-de-moi-wer",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/howard-greenberg",
+    "destination": "/exhibition/collection-de-howard-greenberg",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/vanessa-winship",
+    "destination": "/exhibition/she-dances-on-jackson",
+    "permanent": true
+  },
+  {
+    "source": "/expositions/emmet-gowin",
+    "destination": "/exhibition/une-retrospective",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-vincen-beeckman-parade",
+    "destination": "/publications/vincen-beeckman-parade",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-jenia-fridlyand-mango-season",
+    "destination": "/publications/mango-season-jenia-fridlyand",
+    "permanent": true
+  },
+  {
+    "source": "/publications/martine-franck-images-presse-luttes-feministes",
+    "destination": "/publications/martine-franck",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-arko-datto-where-do-we-go-when-the-final-wave-hits",
+    "destination": "/publications/livre-du-mois-de-septembre-2026-where-do-we-go-when-the-final-wave-hits",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-berangere-fromont-republique",
+    "destination": "/publications/republique-berangere-fromont",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-catherine-lemble-only-barely-still-on-women-and-wilderness",
+    "destination": "/publications/only-barely-still-on-women-and-wilderness-catherine-lemble",
+    "permanent": true
+  },
+  {
+    "source": "/publications/daido-moriyama-lettres-damour-a-photographie",
+    "destination": "/publications/lettres-d-amour-a-la-photographie-daido-moriyama",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-sohrab-hura-snow",
+    "destination": "/publications/snow-sohrab-hura",
+    "permanent": true
+  },
+  {
+    "source": "/publications/nuits-balneaires-eboro",
+    "destination": "/publications/nuits-balneaires-eboro-fr",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-juliette-pavy-spirals",
+    "destination": "/publications/juliette-pavy-spirals",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-balarama-heller-sacred-place",
+    "destination": "/publications/balarama-heller-sacred-place",
+    "permanent": true
+  },
+  {
+    "source": "/publications/henri-cartier-bresson-the-europeans-new-edition-2",
+    "destination": "/publications/henri-cartier-bresson-the-europeans-new-edition",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-charlotte-dumas-entendue",
+    "destination": "/publications/charlotte-dumas-entendue",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-colour-theory",
+    "destination": "/publications/colour-theory",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-chambre-noire-archive-blanche",
+    "destination": "/publications/chambre-noire-archive-blanche",
+    "permanent": true
+  },
+  {
+    "source": "/publications/sibylle-bergemann-monument",
+    "destination": "/publications/sybille-bergemann-the-monument",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-farid-renais-ghimas-angan-angan-harsa",
+    "destination": "/publications/farid-renais-ghimas-angan-angan-harsa",
+    "permanent": true
+  },
+  {
+    "source": "/publications/henri-cartier-bresson-europeens-nouvelle-edition",
+    "destination": "/publications/henri-cartier-bresson-les-europeens-nouvelle-edition",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-lora-webb-nichols-heap-o-livin",
+    "destination": "/publications/lora-webb-nichols-heap-o-livin",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-jorge-panchoaga-kalabongo",
+    "destination": "/publications/jorge-panchoaga-kalabongo",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-jens-klein-ballons",
+    "destination": "/publications/jens-klein-balloons",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-dylan-hausthor-what-the-rain-might-bring",
+    "destination": "/publications/what-the-rain-might-bring",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-alin-cinca-atelier-anonim-vul-ne-ra-bil",
+    "destination": "/publications/atelier-anonim-vul-ne-ra-bil",
+    "permanent": true
+  },
+  {
+    "source": "/publications/richard-avedon-in-the-american-west-version-francaise",
+    "destination": "/publications/richard-avedon-in-the-american-west-version-anglaise-avec-livret-de-traduction",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-lavinia-parlamenti-manfredi-pantanella",
+    "destination": "/publications/lavinia-parlamenti-manfredi-pantanella-the-lines-we-draw",
+    "permanent": true
+  },
+  {
+    "source": "/publications/michael-schmidt-ein-heit",
+    "destination": "/publications/michaell",
+    "permanent": true
+  },
+  {
+    "source": "/publications/paul-fusco-philippe-parreno-rein-jelle-terpstra-the-train",
+    "destination": "/publications/paul-fusco-philippe-parreno-rein-jelle-terpstra-the-train-8-juin-1968-le-dernier-voyage-de-robert-f-kennedy",
+    "permanent": true
+  },
+  {
+    "source": "/publications/catalina-mena-sergio-larrain-photo-perdue",
+    "destination": "/publications/catalina-mena-sergio-larrain-la-photo-perdue",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-ulf-lundin-pictures-of-a-family",
+    "destination": "/publications/livre-du-mois-pictures-of-a-family",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-hady-barryi-am-not-your-mother",
+    "destination": "/publications/i-am-not-your-mother",
+    "permanent": true
+  },
+  {
+    "source": "/publications/henri-cartier-bresson-the-decisive-moment-nouvelle-edition",
+    "destination": "/publications/henri-cartier-bresson-images-a-la-sauvette-nouvelle-edition",
+    "permanent": true
+  },
+  {
+    "source": "/publications/henri-cartier-bresson-martine-franck-fondation-basil-elise-goulandris",
+    "destination": "/publications/martine-franck-henri-cartier-bresson-goulandris",
+    "permanent": true
+  },
+  {
+    "source": "/publications/henri-cartier-bresson-litalie-and-italy",
+    "destination": "/publications/henri-cartier-bresson-henri-cartier-bresson-et-litalie-and-italy",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-maria-denise-dessimoz-the-inevitable-anguish-of-desire",
+    "destination": "/publications/maria-denise-dessimoz-the-inevitable-anguish-of-desire",
+    "permanent": true
+  },
+  {
+    "source": "/publications/reporters-frontieres-77-martine-franck",
+    "destination": "/publications/martine-franck-reporters-sans-frontieres-n-77-martine-franck",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-jason-hendardy-this-is-a-test",
+    "destination": "/publications/jason-hendardy-this-is-a-test",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-barbara-crane",
+    "destination": "/publications/barbara-crane",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-tee-a-corinne-a-forest-fire-between-us",
+    "destination": "/publications/tee-a-corinne-a-forest-fire-between-us",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-violette-bule-michel-otayek-eds-de-lleca-al-cohue",
+    "destination": "/publications/violette-bule-michel-otayek-eds-de-la-lleca-al-cohue",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-carmen-winant-the-last-safe-abortion",
+    "destination": "/publications/carmen-winant-the-last-safe-abortion",
+    "permanent": true
+  },
+  {
+    "source": "/publications/precommande-stephen-shore-vehiculaire-vernaculaire",
+    "destination": "/publications/stephen-shore-vehiculaire-vernaculaire",
+    "permanent": true
+  },
+  {
+    "source": "/publications/pre-commande-henri-cartier-bresson-images-a-sauvette-nouvelle-edition",
+    "destination": "/publications/henri-cartier-bresson-images-a-la-sauvette-nouvelle-edition",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-sophio-medoidze-bastard-sun",
+    "destination": "/publications/sophio-medoidze-bastard-sun",
+    "permanent": true
+  },
+  {
+    "source": "/publications/pre-commande-rahim-fortune-hardtack-signe",
+    "destination": "/publications/rahim-fortune-hardtack",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-sergio-castaneira-limbo",
+    "destination": "/publications/sergio-castaneira-limbo",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-melissa-shook-daily-self-portraits-1972-1973",
+    "destination": "/publications/melissa-shook-daily-self-portraits-1972-1973",
+    "permanent": true
+  },
+  {
+    "source": "/publications/ensemble-alessandra-sanguinetti",
+    "destination": "/publications/alessandra-sanguinetti-the-adventures-of-guille-and-belinda-and-the-enigmatic-meaning-of-their-dreams",
+    "permanent": true
+  },
+  {
+    "source": "/publications/alessandra-sanguinetti-the-adventures-of-guille-and-belinda-and-the-illusion-of-an-everlasting-summer",
+    "destination": "/publications/alessandra-sanguinetti-the-adventures-of-guille-and-belinda-and-the-enigmatic-meaning-of-their-dreams",
+    "permanent": true
+  },
+  {
+    "source": "/publications/autopsie-du-spectacle",
+    "destination": "/publications/weegee-autopsie-du-spectacle",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-sophy-rickett-pissing-women",
+    "destination": "/publications/livre-du-mois-pissing-women",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-de-decembre-nucleo-wouter-van-de-voorde",
+    "destination": "/publications/wouter-van-de-voorde-nucleo",
+    "permanent": true
+  },
+  {
+    "source": "/publications/ensemble-henri-cartier-bresson",
+    "destination": "/prix-henri-cartier-bresson-pour-l-ensemble-de-l-oeuvre",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-odette-england-woman-wearing-ring-shields-face-from-flash",
+    "destination": "/publications/odette-england-woman-wearing-ring-shields-face-from-flash",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-bharat-sikka-the-sapper",
+    "destination": "/publications/livre-du-mois-the-sapper",
+    "permanent": true
+  },
+  {
+    "source": "/publications/ensemble-carolyn-drake",
+    "destination": "/publications/carolyn-drake-men-untitled",
+    "permanent": true
+  },
+  {
+    "source": "/publications/ensemble-ruth-orkin",
+    "destination": "/publications/ruth-orkin-bike-trip-usa-1939-fr-copie",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-bilateral-samuel-gratacap",
+    "destination": "/publications/samuel-gratacap-bilateral",
+    "permanent": true
+  },
+  {
+    "source": "/publications/livre-mois-olenka-carrasco-patria",
+    "destination": "/publications/olenka-carrasco-patria",
+    "permanent": true
+  },
+  {
+    "source": "/publications/puis-garder-quelques-secrets",
+    "destination": "/publications/henri-cartier-bresson-puis-je-garder-quelques-secrets",
+    "permanent": true
+  },
+  {
+    "source": "/publications/odette-england-woman-wearing-ring-shields-face-from-glash",
+    "destination": "/publications/odette-england-woman-wearing-ring-shields-face-from-flash",
+    "permanent": true
+  },
+  {
+    "source": "/publications/raymond-meeks-the-inhabitants",
+    "destination": "/publications/raymond-meeks-the-inhabitants-fr",
+    "permanent": true
+  },
+  {
+    "source": "/publications/ruth-orkin-bike-trip-usa-1939",
+    "destination": "/publications/ruth-orkin-bike-trip-usa-1939-fr-copie",
+    "permanent": true
+  },
+  {
+    "source": "/publications/henri-cartier-bresson-helen-levitt-mexico",
+    "destination": "/publications/helen-levitt-henri-cartier-bresson-mexique-mexico",
+    "permanent": true
+  },
+  {
+    "source": "/publications/martin-parr-the-last-resort",
+    "destination": "/publications/henri-cartier-bresson-martin-parr-les-anglais-the-english",
+    "permanent": true
+  },
+  {
+    "source": "/publications/jan-groover-photographe-laboratoire-formes",
+    "destination": "/publications/jan-groover-laboratoire-des-formes",
+    "permanent": true
+  },
+  {
+    "source": "/publications/henri-cartier-bresson-martin-parr-anglais-the-english",
+    "destination": "/publications/henri-cartier-bresson-martin-parr-les-anglais-the-english",
+    "permanent": true
+  },
+  {
+    "source": "/publications/clement-cheroux-lavant-garde-jeu-photographie-1890-1940",
+    "destination": "/publications/avant-l-avant-garde-du-jeu-en-photographie-1890-1940",
+    "permanent": true
+  },
+  {
+    "source": "/publications/nan-goldin-the-ballad-of-sexual-dependency",
+    "destination": "/publications/nan-goldin-ballad-of-sexual-dependency",
+    "permanent": true
+  },
+  {
+    "source": "/publications/henri-cartier-bresson-europeans",
+    "destination": "/publications/henri-cartier-bresson-the-europeans-new-edition",
+    "permanent": true
+  },
+  {
+    "source": "/publications/mathieu-pernot-ruine-de-demeure",
+    "destination": "/publications/mathieu-pernot-la-ruine-de-sa-demeure",
+    "permanent": true
+  },
+  {
+    "source": "/publications/carolyn-drake-knit-club",
+    "destination": "/publications/carolyn-drake-men-untitled",
+    "permanent": true
+  },
+  {
+    "source": "/publications/vasantha-yogananthan-amma",
+    "destination": "/publications/vasantha-yogananthan-mystery-street",
+    "permanent": true
+  },
+  {
+    "source": "/publications/raymond-meeks-somersault",
+    "destination": "/publications/raymond-meeks-the-inhabitants-fr",
+    "permanent": true
+  },
+  {
+    "source": "/publications/john-coplans-corps",
+    "destination": "/conversation/john-coplans-les-relations-du-corps",
+    "permanent": true
+  },
+  {
+    "source": "/publications/robert-adams-the-place-we-live",
+    "destination": "/publications/robert-adams-our-lives-and-our-children",
+    "permanent": true
+  },
+  {
+    "source": "/publications/henri-cartier-bresson-grand-jeu",
+    "destination": "/publications/henri-cartier-bresson-le-grand-jeu",
+    "permanent": true
+  },
+  {
+    "source": "/publications/steel-town",
+    "destination": "/publications/stephen-shore-steel-town",
+    "permanent": true
+  },
+  {
+    "source": "/publications/coffret-femmes-photographes-3-vol",
+    "destination": "/publications/clara-bouveresse-photopoche-coffret-femmes-photographes-3-vol",
+    "permanent": true
+  },
+  {
+    "source": "/publications/jeff-wall-smaller-pictures-edition-limitee",
+    "destination": "/publications/jeff-wall-smaller-pictures",
+    "permanent": true
+  },
+  {
+    "source": "/publications/histoire-mondiale-femmes-photographes",
+    "destination": "/publications/clara-bouveresse-photopoche-coffret-femmes-photographes-3-vol",
+    "permanent": true
+  },
+  {
+    "source": "/publications/gregory-halpern-soleil-cou-coupe",
+    "destination": "/publications/let-the-sun-beheaded-be",
+    "permanent": true
+  },
+  {
+    "source": "/publications/henri-cartier-bresson-the-decisive-moment",
+    "destination": "/publications/henri-cartier-bresson-images-a-la-sauvette-nouvelle-edition",
+    "permanent": true
+  },
+  {
+    "source": "/publications/henri-cartier-bresson-cina-1948-1949-1958",
+    "destination": "/publications/henri-cartier-bresson-catalogue-china-1948-1949-1958-it",
+    "permanent": true
+  },
+  {
+    "source": "/publications/henri-cartier-bresson-chine-1948-1949-1958",
+    "destination": "/publications/henri-cartier-bresson-catalogue-china-1948-1949-1958-en",
+    "permanent": true
+  },
+  {
+    "source": "/publications/la-voix-du-voir",
+    "destination": "/publications/clement-cheroux-la-voix-du-voir",
+    "permanent": true
+  },
+  {
+    "source": "/publications/robert-adams-hope-is-a-risk-that-must-be-run",
+    "destination": "/publications/hope-is-a-risk-that-must-be-run",
+    "permanent": true
+  },
+  {
+    "source": "/publications/sergio-larrain-el-rectangulo-mano",
+    "destination": "/publications/sergio-larrain-el-rectangulo-en-la-mano",
+    "permanent": true
+  },
+  {
+    "source": "/publications/patrick-faigenbaum-leclairement",
+    "destination": "/publications/patrick-faigenbaum-kolkata-calcutta",
+    "permanent": true
+  },
+  {
+    "source": "/publications/vanessa-winship-and-time-folds",
+    "destination": "/publications/vanessa-winship-she-dances-on-jackson",
+    "permanent": true
+  },
+  {
+    "source": "/publications/patrick-faigenbaum-santulussurgiu",
+    "destination": "/publications/patrick-faigenbaum-kolkata-calcutta",
+    "permanent": true
+  },
+  {
+    "source": "/publications/all-about-saul-leiter",
+    "destination": "/publications/saul-leiter-retrospective-1923-2013",
+    "permanent": true
+  },
+  {
+    "source": "/publications/jeff-wall",
+    "destination": "/publications/jeff-wall-smaller-pictures",
+    "permanent": true
+  },
+  {
+    "source": "/publications/henri-cartier-bresson-danses-a-bali",
+    "destination": "/publications/henri-cartier-bresson-les-danses-a-bali",
+    "permanent": true
+  },
+  {
+    "source": "/publications/dlubak-heritier-gardes",
+    "destination": "/publications/dlubak-heritier-des-avant-gardes",
+    "permanent": true
+  },
+  {
+    "source": "/publications/henri-cartier-bresson-images-la-sauvette",
+    "destination": "/publications/henri-cartier-bresson-images-a-la-sauvette-nouvelle-edition",
+    "permanent": true
+  },
+  {
+    "source": "/publications/henri-cartier-bresson-photographe-2",
+    "destination": "/conversation/eugene-atget-ou-la-place-du-photographe",
+    "permanent": true
+  },
+  {
+    "source": "/publications/francesca-woodman-devenir-ange",
+    "destination": "/exhibition/on-being-an-angel",
+    "permanent": true
+  },
+  {
+    "source": "/publications/patrick-faigenbaum-kolkatacalcutta",
+    "destination": "/publications/patrick-faigenbaum-kolkata-calcutta",
+    "permanent": true
+  },
+  {
+    "source": "/publications/pieter-hugo-kin",
+    "destination": "/exhibition/kin",
+    "permanent": true
+  },
+  {
+    "source": "/publications/martine-franck-photo-poche",
+    "destination": "/publications/martine-franck-photopoche-martine-franck",
+    "permanent": true
+  },
+  {
+    "source": "/publications/siecle-dhenri-cartier-bresson",
+    "destination": "/publications/pierre-assouline-cartier-bresson-loeil-du-siecle",
+    "permanent": true
+  },
+  {
+    "source": "/publications/les-choix-dhenri-cartier-bresson",
+    "destination": "/exhibition/les-choix-d-henri-cartier-bresson",
+    "permanent": true
+  },
+  {
+    "source": "/publications/photographies",
+    "destination": "/exhibition/110-photographies-de-moi-wer",
+    "permanent": true
+  },
+  {
+    "source": "/publications/cartier-bresson-loeil-du-siecle",
+    "destination": "/publications/pierre-assouline-cartier-bresson-loeil-du-siecle",
+    "permanent": true
+  },
+  {
+    "source": "/publications/irving-penn-small-trades",
+    "destination": "/exhibition/les-petits-metiers",
+    "permanent": true
+  },
+  {
+    "source": "/publications/revoir-henri-cartier-bresson",
+    "destination": "/publications/henri-cartier-bresson-revoir-paris",
+    "permanent": true
+  },
+  {
+    "source": "/publications/martine-franck-venus-dailleurs-peintres-sculpteurs-paris-depuis-1945",
+    "destination": "/publications/martine-franck-venus-dailleurs-peintres-et-sculpteurs-a-paris-depuis-1945-fr",
+    "permanent": true
+  },
+  {
+    "source": "/publications/henri-cartier-bresson-walker-evans-photographier-lamerique-1929-1947",
+    "destination": "/exhibition/photographier-l-amerique-1929-1947",
+    "permanent": true
+  },
+  {
+    "source": "/publications/scrapbook-dhenri-cartier-bresson",
+    "destination": "/publications/henri-cartier-bresson-scrapbook",
+    "permanent": true
+  },
+  {
+    "source": "/publications/joan-colom-les-gens-du-raval",
+    "destination": "/exhibition/les-gens-du-raval",
+    "permanent": true
+  },
+  {
+    "source": "/publications/manuel-alvarez-bravo-henri-cartier-bresson-walker-evans-documentary-and-anti-graphic-photographs",
+    "destination": "/exhibition/documentary-and-anti-graphic-photographs",
+    "permanent": true
+  },
+  {
+    "source": "/publications/henri-cartier-bresson-alberto-giacometti-communaute-regards",
+    "destination": "/exhibition/une-communaute-de-regards",
+    "permanent": true
+  },
+  {
+    "source": "/publications/bruce-davidson-time-of-change",
+    "destination": "/exhibition/time-of-change-et-100th-street",
+    "permanent": true
+  },
+  {
+    "source": "/publications/fazal-sheikh-ladli",
+    "destination": "/exhibition/moksha-et-ladli",
+    "permanent": true
+  },
+  {
+    "source": "/publications/saul-leiter",
+    "destination": "/publications/saul-leiter-retrospective-1923-2013",
+    "permanent": true
+  },
+  {
+    "source": "/publications/harry-callahan-variations",
+    "destination": "/exhibition/variations",
+    "permanent": true
+  },
+  {
+    "source": "/publications/guido-guidi-veramente",
+    "destination": "/exhibition/veramente",
+    "permanent": true
+  },
+  {
+    "source": "/publications/august-sander-voir-observer-penser",
+    "destination": "/publications/august-sander-voir-observer-et-penser",
+    "permanent": true
+  },
+  {
+    "source": "/publications/camel-for-the-fazal-sheikh",
+    "destination": "/exhibition/a-camel-for-the-son-et-the-victor-weeps",
+    "permanent": true
+  },
+  {
+    "source": "/publications/robert-doisneau-du-metier-loeuvre",
+    "destination": "/publications/robert-doisneau-du-metier-a-loeuvre",
+    "permanent": true
+  },
+  {
+    "source": "/publications/emmet-gowin",
+    "destination": "/publications/emmet-gowin-catalogue-emmet-gowin-signe",
+    "permanent": true
+  },
+  {
+    "source": "/publications/she-dances-on-jackson",
+    "destination": "/publications/vanessa-winship-she-dances-on-jackson",
+    "permanent": true
+  },
+  {
+    "source": "/publications/open-see-jim-goldberg",
+    "destination": "/exhibition/open-see",
+    "permanent": true
+  },
+  {
+    "source": "/publications/collection-howard-greenberg",
+    "destination": "/publications/catalogue-howard-greenberg-collection",
+    "permanent": true
+  },
+  {
+    "source": "/publications/tir-photographique",
+    "destination": "/publications/clement-cheroux-henri-cartier-bresson-le-tir-photographique",
+    "permanent": true
+  },
+  {
+    "source": "/laureats/tarrah-krajnak",
+    "destination": "/artist/tarrah-krajnak",
+    "permanent": true
+  },
+  {
+    "source": "/laureats/karim-kal",
+    "destination": "/artist/karim-kal",
+    "permanent": true
+  },
+  {
+    "source": "/laureats/carolyn-drake",
+    "destination": "/artist/carolyn-drake",
+    "permanent": true
+  },
+  {
+    "source": "/laureats/mathieu-pernot",
+    "destination": "/artist/mathieu-pernot",
+    "permanent": true
+  },
+  {
+    "source": "/laureats/guy-tillim",
+    "destination": "/artist/guy-tillim",
+    "permanent": true
+  },
+  {
+    "source": "/laureats/claude-iverne",
+    "destination": "/artist/claude-iverne",
+    "permanent": true
+  },
+  {
+    "source": "/laureats/josef-koudelka",
+    "destination": "/artist/josef-koudelka",
+    "permanent": true
+  },
+  {
+    "source": "/laureats/chris-killip",
+    "destination": "/artist/chris-killip",
+    "permanent": true
+  },
+  {
+    "source": "/laureats/larry-towell-2",
+    "destination": "/artist/larry-towell",
+    "permanent": true
+  },
+  {
+    "source": "/laureats/jim-goldberg",
+    "destination": "/artist/jim-goldberg",
+    "permanent": true
+  },
+  {
+    "source": "/laureats/fazal-sheikh",
+    "destination": "/artist/fazal-sheikh",
+    "permanent": true
+  },
+  {
+    "source": "/laureats/patrick-faigenbaum",
+    "destination": "/artist/patrick-faigenbaum",
+    "permanent": true
+  },
+  {
+    "source": "/laureats/vanessa-winship",
+    "destination": "/artist/vanessa-winship",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/ratp",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/gutenberg",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/iguzzini",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/paris-nuit-fr",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/bnf",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/transfuge",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/mois-de-photo-grand-paris",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/le-point-du-jour",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/fundacio-foto-colectania",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/artnet",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/telerama",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/prohelvetia",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/terra-foundation",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/aforge-finance",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/journal-arts",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/arte",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/die-photographische-sammlungsk-stiftung-kultur",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/azart-photographie",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/japan-foundation",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/japan-airlines",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/ambassade-etats-unis-damerique",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/vogue-paris",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/connaissance-arts",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/groupe-wendel",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/wombat",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/musee-lelysee-lausanne",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/figaro-scope",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/rfi",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/entre",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/institut-culturel-italien-paris",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/time-out-paris",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/mois-photo",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/artistik-rezo",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/mapfre",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/olympus",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/france-culture",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/partenaire/hermes",
+    "destination": "/mecenes-et-partenaires",
+    "permanent": true
+  },
+  {
+    "source": "/cp_biographies/martine-franck",
+    "destination": "/martine-franck",
+    "permanent": true
+  },
+  {
+    "source": "/cp_biographies/henri-cartier-bresson",
+    "destination": "/henri-cartier-bresson",
+    "permanent": true
+  },
+  {
+    "source": "/category/non-classe",
+    "destination": "/",
+    "permanent": true
+  },
+  {
+    "source": "/type-rencontres/bold",
+    "destination": "/programme/evenements",
+    "permanent": true
+  },
+  {
+    "source": "/type-rencontres/journee-detude",
+    "destination": "/programme/evenements",
+    "permanent": true
+  },
+  {
+    "source": "/type-rencontres/la-place-des-images",
+    "destination": "/programme/evenements",
+    "permanent": true
+  },
+  {
+    "source": "/type-rencontres/visites-commentees",
+    "destination": "/programme/visites-commentees",
+    "permanent": true
+  },
+  {
+    "source": "/type-rencontres/conversations",
+    "destination": "/toutes-les-ressources",
+    "permanent": true
+  },
+  {
+    "source": "/type-rencontres/feuilletage",
+    "destination": "/feuilletages",
+    "permanent": true
+  },
+  {
+    "source": "/type-rencontres/grands-entretiens",
+    "destination": "/toutes-les-ressources",
+    "permanent": true
+  },
+  {
+    "source": "/type-rencontres/projection-2",
+    "destination": "/programme/evenements",
+    "permanent": true
+  },
+  {
+    "source": "/type-rencontres/rendez-vous-du-livre",
+    "destination": "/programme/evenements",
+    "permanent": true
+  },
+  {
+    "source": "/type-rencontres/seminaire",
+    "destination": "/programme/evenements",
+    "permanent": true
+  },
+  {
+    "source": "/type-actualites/une-image-des-images",
+    "destination": "/une-image-des-images",
+    "permanent": true
+  },
+  {
+    "source": "/type-publication/autres",
+    "destination": "/librairie",
+    "permanent": true
+  },
+  {
+    "source": "/type-publication/catalogues",
+    "destination": "/librairie",
+    "permanent": true
+  },
+  {
+    "source": "/type-publication/for-sale",
+    "destination": "/librairie",
+    "permanent": true
+  },
+  {
+    "source": "/type-publication/hcb",
+    "destination": "/librairie",
+    "permanent": true
+  },
+  {
+    "source": "/type-publication/le-livre-du-mois",
+    "destination": "/librairie",
+    "permanent": true
+  },
+  {
+    "source": "/type-publication/hcb-mf",
+    "destination": "/librairie",
+    "permanent": true
+  }
+]

@@ -415,3 +415,10 @@ export function getYouTubeThumbnails(url: string): string[] {
     `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`,
   ];
 }
+
+// Un produit Shopify sans options n'a qu'une variante "Default Title" :
+// pas de choix à proposer, on ajoute directement cette variante au panier.
+export const DEFAULT_VARIANT_TITLE = "Default Title";
+export const isSimpleProduct = (
+  variants?: Array<{ title?: string | null }> | null,
+) => !variants?.some((v) => v.title && v.title !== DEFAULT_VARIANT_TITLE);
