@@ -1,4 +1,4 @@
-import { createHmac } from "crypto";
+import { createHash, createHmac } from "crypto";
 import { createClient, type SanityClient } from "@sanity/client";
 import { descriptionHtmlToBlocks } from "../../../lib/utils";
 
@@ -544,7 +544,16 @@ export async function buildProductFields(
     images: restImages,
   };
 
-  return { id, synced };
+  // Empreinte du contenu synchronisé (hors syncedAt) : permet de ne pas
+  // réécrire un produit inchangé. Chaque écriture déclenche les webhooks
+  // Sanity (revalidation, et tout hook de déploiement éventuel).
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
+  const { syncedAt: _syncedAt, ...hashed } = synced;
+  const syncHash = createHash("sha1")
+    .update(JSON.stringify(hashed))
+    .digest("hex");
+
+  return { id, synced: { ...synced, syncHash }, syncHash };
 }
 
 // ─── Upsert tagProduct documents for Shopify collections ──────────────────────
@@ -577,7 +586,16 @@ function collectionsFromProduct(
 
 async function upsertTagProducts(items: CollectionSyncItem[]): Promise<void> {
   if (items.length === 0) return;
-  const transaction = getSanityClient().transaction();
+  const client = getSanityClient();
+  const transaction = client.transaction();
+
+  // N'écrit que les collections nouvelles ou modifiées : une écriture de
+  // tagProduct revalide tout le shop (cf. FANOUT_TAGS du webhook revalidate).
+  const docIds = items.map(({ id }) => `shopify-collection-${id.split("/").pop()}`);
+  const existing: { _id: string; title?: unknown; handle?: string; shopifyId?: string }[] =
+    await client.fetch(`*[_id in $docIds]{ _id, title, handle, shopifyId }`, { docIds });
+  const existingById = new Map(existing.map((d) => [d._id, d]));
+  let queued = 0;
 
   for (const { id, handle, localeData } of items) {
     const numericId = id.split("/").pop();
@@ -585,6 +603,18 @@ async function upsertTagProducts(items: CollectionSyncItem[]): Promise<void> {
     const title = Object.fromEntries(
       LOCALES.map(({ key }) => [key, localeData[key].title]),
     );
+    const current = existingById.get(docId);
+    if (
+      current &&
+      current.handle === handle &&
+      current.shopifyId === id &&
+      LOCALES.every(
+        ({ key }) => (current.title as any)?.[key] === title[key],
+      )
+    ) {
+      continue;
+    }
+    queued++;
     const slug = { _type: "slug", current: handle };
     transaction
       .createIfNotExists({
@@ -598,7 +628,7 @@ async function upsertTagProducts(items: CollectionSyncItem[]): Promise<void> {
       .patch(docId, { set: { title, handle, shopifyId: id } });
   }
 
-  await transaction.commit();
+  if (queued > 0) await transaction.commit();
 }
 
 // ─── Sync all products ────────────────────────────────────────────────────────
@@ -607,6 +637,7 @@ export async function syncProducts(
   opts: { limit?: number; upsert?: boolean; sortByUpdated?: boolean } = {},
 ): Promise<{
   synced: number;
+  unchanged: number;
   failed: number;
   ids: string[];
 }> {
@@ -631,13 +662,16 @@ export async function syncProducts(
   // By default (upsert: false) only patch documents that already exist in
   // Sanity — this prevents deleted products from being recreated on every sync.
   // Pass upsert: true for the initial go-live import.
-  const existingIds = opts.upsert
-    ? null
-    : new Set<string>(await client.fetch(`*[_type == "product"]._id`));
+  const existing: { _id: string; syncHash?: string }[] = await client.fetch(
+    `*[_type == "product" && !(_id in path("drafts.**"))]{ _id, syncHash }`,
+  );
+  const existingHash = new Map(existing.map((d) => [d._id, d.syncHash]));
+  const existingIds = opts.upsert ? null : new Set<string>(existingHash.keys());
 
   const BATCH_SIZE = 20;
   let synced = 0;
   let failed = 0;
+  let unchanged = 0;
   const ids: string[] = [];
 
   for (let i = 0; i < products.length; i += BATCH_SIZE) {
@@ -647,7 +681,7 @@ export async function syncProducts(
 
     for (const { base, locale } of batch) {
       try {
-        const { id, synced: s } = await buildProductFields(
+        const { id, synced: s, syncHash } = await buildProductFields(
           base,
           locale,
           artists,
@@ -655,6 +689,10 @@ export async function syncProducts(
 
         const docExists = existingIds === null || existingIds.has(id);
         if (!docExists) continue; // skip products deleted in Sanity
+        if (existingHash.get(id) === syncHash) {
+          unchanged++;
+          continue; // rien n'a changé côté Shopify : pas d'écriture
+        }
 
         if (existingIds === null) {
           // upsert mode: create if missing
@@ -681,7 +719,7 @@ export async function syncProducts(
   if (failed > 0)
     console.error(`[shopify-sync] ${failed} product(s) failed to sync`);
 
-  return { synced, failed, ids };
+  return { synced, unchanged, failed, ids };
 }
 
 // ─── Sync single product ──────────────────────────────────────────────────────
@@ -711,13 +749,27 @@ export async function syncProduct(shopifyId: string): Promise<{
 
   await upsertTagProducts(collectionsFromProduct(base, locale));
 
-  const { id, synced } = await buildProductFields(base, locale, artists);
+  const { id, synced, syncHash } = await buildProductFields(
+    base,
+    locale,
+    artists,
+  );
 
-  await client
-    .transaction()
-    .createIfNotExists({ _type: "product", _id: id, ...synced })
-    .patch(id, { set: synced })
-    .commit();
+  // Shopify envoie souvent plusieurs products/update pour une seule
+  // modification : on n'écrit que si le contenu a réellement changé.
+  const currentHash: string | null = await client.fetch(
+    `*[_id == $id][0].syncHash`,
+    { id },
+  );
+  const changed = currentHash !== syncHash;
+
+  if (changed) {
+    await client
+      .transaction()
+      .createIfNotExists({ _type: "product", _id: id, ...synced })
+      .patch(id, { set: synced })
+      .commit();
+  }
 
   return {
     sanityId: id,

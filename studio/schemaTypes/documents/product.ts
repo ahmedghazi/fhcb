@@ -116,6 +116,14 @@ export default defineType({
       readOnly: true,
       group: 'shop',
     }),
+    // Empreinte des champs Shopify : la synchro ne réécrit pas un produit inchangé
+    defineField({
+      name: 'syncHash',
+      type: 'string',
+      readOnly: true,
+      hidden: true,
+      group: 'shop',
+    }),
 
     defineField({
       name: 'artists',

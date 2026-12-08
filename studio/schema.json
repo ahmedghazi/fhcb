@@ -9341,6 +9341,13 @@
         },
         "optional": true
       },
+      "syncHash": {
+        "type": "objectAttribute",
+        "value": {
+          "type": "string"
+        },
+        "optional": true
+      },
       "artists": {
         "type": "objectAttribute",
         "value": {

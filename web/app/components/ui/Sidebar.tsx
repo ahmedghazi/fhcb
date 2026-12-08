@@ -68,7 +68,6 @@ const Sidebar = ({ input }: Props) => {
     products,
     keyVal,
   } = input;
-  console.log("Sidebar", input);
   return (
     <aside className='sidebar'>
       {commissariat && (
