@@ -12,11 +12,23 @@ html {
   &.is-loading {
     // opacity: 0;
   }
+  // Visiteur anglophone : page masquée jusqu'à ce que le client applique "en"
+  // (cf. script inline de layout.tsx + LocaleContextProvider). L'animation
+  // réaffiche la page au bout de 1,5 s si le JS n'a pas tourné.
+  &.locale-pending #page {
+    visibility: hidden;
+    animation: locale-reveal 0s 1.5s forwards;
+  }
   &.no-scroll {
     &,
     body {
       // overflow: hidden;
     }
+  }
+}
+@keyframes locale-reveal {
+  to {
+    visibility: visible;
   }
 }
 body {

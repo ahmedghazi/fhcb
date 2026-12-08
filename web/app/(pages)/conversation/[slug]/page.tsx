@@ -69,3 +69,10 @@ const ConversationTemplate: NextPage<PageProps> = async ({ params }) => {
 };
 
 export default ConversationTemplate;
+
+// Pas de pré-rendu au build : chaque page est générée à la première visite
+// puis servie depuis le cache ISR (revalidée par le webhook Sanity).
+// Sans cette fonction, la route serait rendue à chaque requête.
+export async function generateStaticParams() {
+  return [];
+}

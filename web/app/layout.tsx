@@ -7,7 +7,7 @@ import { PageContextProvider } from "./context/PageContext";
 import { getSettings } from "./sanity-api/sanity-queries";
 import { LocaleContextProvider } from "./context/LocaleContext";
 import { LOCALE_COOKIE_NAME } from "./config/cookies";
-import { cookies, draftMode } from "next/headers";
+import { draftMode } from "next/headers";
 import VisualEditing from "./components/ui/VisualEditingLazy";
 import { SanityLive } from "./sanity-api/sanity.live";
 import localFont from "next/font/local";
@@ -93,17 +93,28 @@ export default async function RootLayout({
   const settings = await getSettings();
   const bandeauContextuel = settings?.bandeauContextuel;
   const { isEnabled } = await draftMode();
-  const localeCookie = (await cookies()).get(LOCALE_COOKIE_NAME)?.value;
-  const initialLocale = localeCookie === "en" ? "en" : "fr";
+  // Pas de cookies() ici : ça rendrait toutes les pages dynamiques (rendu à
+  // chaque requête au lieu du cache ISR). Le HTML est rendu en français ; la
+  // langue enregistrée est appliquée côté client par LocaleContextProvider.
   return (
     <html
-      lang={initialLocale}
-      className={clsx("is-loading", PPRightGrotesk.className)}>
+      lang='fr'
+      className={clsx("is-loading", PPRightGrotesk.className)}
+      suppressHydrationWarning>
+      <head>
+        {/* Visiteur anglophone : masque la page le temps que le client
+            applique "en", pour éviter un flash du contenu français. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{if(/(?:^|; )${LOCALE_COOKIE_NAME}=en(?:;|$)/.test(document.cookie)){var d=document.documentElement;d.lang="en";d.classList.add("locale-pending")}}catch(e){}`,
+          }}
+        />
+      </head>
       <body className={clsx("is-loading")} data-theme='theme-fhcb'>
         <NavigationProgressBar />
         <div id='page'>
           <Gridder />
-          <LocaleContextProvider initialLocale={initialLocale}>
+          <LocaleContextProvider>
             <CookieWrapper settings={settings}>
               <PageContextProvider settings={settings}>
                 <CartContextProvider>

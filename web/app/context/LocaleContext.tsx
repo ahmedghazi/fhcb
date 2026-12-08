@@ -1,5 +1,11 @@
 "use client";
-import React, { createContext, useContext, ReactNode, useState } from "react";
+import React, {
+  createContext,
+  useContext,
+  ReactNode,
+  useState,
+  useLayoutEffect,
+} from "react";
 import { LOCALE_COOKIE_NAME, LOCALE_COOKIE_MAX_AGE } from "@/app/config/cookies";
 
 interface LocaleContextProps {
@@ -19,6 +25,23 @@ export const LocaleContextProvider = ({
   initialLocale = "fr",
 }: LocaleContextProps) => {
   const [locale, setLocale] = useState<string>(initialLocale);
+
+  // Le serveur rend toujours en "fr" (pages statiques) : on applique ici la
+  // langue enregistrée, avant le premier affichage côté client. Le script
+  // inline du layout masque la page (html.locale-pending) en attendant.
+  useLayoutEffect(() => {
+    const saved = document.cookie.match(
+      new RegExp(`(?:^|; )${LOCALE_COOKIE_NAME}=([^;]*)`),
+    )?.[1];
+    if (saved === "en" && locale !== "en") {
+      // Voulu : synchro unique depuis le cookie, avant le premier affichage
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      setLocale("en");
+      return;
+    }
+    document.documentElement.lang = locale;
+    document.documentElement.classList.remove("locale-pending");
+  }, [locale]);
 
   const dispatch: React.Dispatch<React.SetStateAction<string>> = (value) => {
     setLocale((prev) => {

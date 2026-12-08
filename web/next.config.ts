@@ -19,6 +19,9 @@ const nextConfig: NextConfig = {
     root: path.resolve(__dirname),
   },
   images: {
+    // Images redimensionnées par le CDN Sanity, pas par Vercel
+    loader: "custom",
+    loaderFile: "./app/lib/image-loader.ts",
     dangerouslyAllowSVG: true,
     remotePatterns: [{ hostname: "cdn.sanity.io" }],
   },
