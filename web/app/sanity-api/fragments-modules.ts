@@ -106,10 +106,19 @@ export const textSidebarUI = `
         }
       },
 
-      partenaires[]->{
-        ...,
-        imageCover{
-          ${imageAsset}
+      // keyVal inline OU référence à un partenaire (cf. studio sidebarGenerique)
+      partenaires[]{
+        _type == "reference" => @->{
+          ...,
+          "image": imageCover{
+            ${imageAsset}
+          }
+        },
+        _type == "keyVal" => {
+          ...,
+          "image": image{
+            ${imageAsset}
+          }
         }
       },
       partenairesMedia[]{
