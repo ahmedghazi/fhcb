@@ -5,12 +5,58 @@ import {
   _localizeText,
 } from "@/app/sanity-api/utils";
 import React from "react";
+import clsx from "clsx";
 import Figure from "./Figure";
 import Link from "next/link";
 import BtnAddToCart from "../shop/BtnAddToCart";
 
 type Props = {
   input: SidebarGeneriqueExpanded;
+};
+
+// keyVal ou partenaire référencé, normalisé par le fragment sidebarPartner
+type PartnerItem = {
+  title?: unknown;
+  text?: unknown;
+  image?: { asset?: unknown } | null;
+} | null;
+
+type PartnerListProps = {
+  items?: ReadonlyArray<unknown> | null;
+  label: string;
+  className?: string;
+};
+
+const PartnerList = ({ items, label, className }: PartnerListProps) => {
+  if (!items || items.length === 0) return null;
+  return (
+    <div className={clsx("sidebar__item", className)}>
+      <h3 className='c-tag underline'>{label}</h3>
+      <ul>
+        {(items as PartnerItem[]).map((item, i) =>
+          item ? (
+            <li key={i}>
+              {Boolean(item.title) && (
+                <div>{_localizeField(item.title) || ""}</div>
+              )}
+              {Boolean(item.text) && (
+                <div className='c-body--tight'>
+                  {_localizeField(item.text) || ""}
+                </div>
+              )}
+              {Boolean(item.image?.asset) && (
+                <Figure
+                  asset={item.image?.asset}
+                  width={288}
+                  sizes='96px'
+                />
+              )}
+            </li>
+          ) : null,
+        )}
+      </ul>
+    </div>
+  );
 };
 
 const Sidebar = ({ input }: Props) => {
@@ -42,98 +88,20 @@ const Sidebar = ({ input }: Props) => {
           </ul>
         </div>
       )}
-      {coProduction && (
-        <div className='sidebar__item sidebar__coproduction'>
-          <h3 className='c-tag underline'>{_localizeText("coProduction")}</h3>
-          {/* <pre>{JSON.stringify(coProduction, null, 2)}</pre> */}
-          <ul>
-            {coProduction.map((item, i) => (
-              <li key={i}>
-                <>
-                  {item?.text && (
-                    <div className='c-body--tight'>
-                      {_localizeField(item?.text)}
-                    </div>
-                  )}
-                  {item?._type === "partenaire" &&
-                    item?.imageCover &&
-                    item?.imageCover?.asset && (
-                      <Figure
-                        asset={item.imageCover.asset}
-                        width={288}
-                        sizes='96px'
-                      />
-                    )}
-                </>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
-      {partenaires && (
-        <div className='sidebar__item sidebar__partenaires'>
-          <h3 className='c-tag underline'>{_localizeText("partenaires")}</h3>
-          <ul>
-            {partenaires.map((item: any, i: number) => (
-              <li key={i}>
-                {item && (
-                  <>
-                    {item.title && (
-                      <div>{_localizeField(item.title) || ""}</div>
-                    )}
-                    {item.text && (
-                      <div className='c-body--tight'>
-                        {_localizeField(item.text) || ""}
-                      </div>
-                    )}
-                    {item.image && item.image.asset && (
-                      <Figure
-                        asset={item.image.asset}
-                        width={288}
-                        sizes='96px'
-                      />
-                    )}
-                  </>
-                )}
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
-      {partenairesMedia && (
-        <div className='sidebar__item'>
-          <h3 className='c-tag underline'>
-            {_localizeText("partenairesMedia")}
-          </h3>
-          {/* <pre>{JSON.stringify(partenairesMedia, null, 2)}</pre> */}
-          <ul>
-            {partenairesMedia.map((item: any, i: number) => (
-              <li key={i}>
-                {item && (
-                  <>
-                    {/* <pre>{JSON.stringify(item, null, 2)}</pre> */}
-                    {item && item.title && (
-                      <div>{_localizeField(item.title) || ""}</div>
-                    )}
-                    {item.text && (
-                      <div className='c-body--tight'>
-                        {_localizeField(item.text) || ""}
-                      </div>
-                    )}
-                    {item.image && item.image.asset && (
-                      <Figure
-                        asset={item.image.asset}
-                        width={288}
-                        sizes='96px'
-                      />
-                    )}
-                  </>
-                )}
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
+      <PartnerList
+        items={coProduction}
+        label={_localizeText("coProduction")}
+        className='sidebar__coproduction'
+      />
+      <PartnerList
+        items={partenaires}
+        label={_localizeText("partenaires")}
+        className='sidebar__partenaires'
+      />
+      <PartnerList
+        items={partenairesMedia}
+        label={_localizeText("partenairesMedia")}
+      />
       {products && (
         <div className='sidebar__item sidebar__products'>
           <ul>

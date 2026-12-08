@@ -83,6 +83,24 @@ export const textImageUI = `
   }
 `;
 
+// Items des listes partenaires de la sidebar (coProduction, partenaires,
+// partenairesMedia) : keyVal saisi directement OU référence à un partenaire
+// (cf. studio sidebarGenerique). L'image est toujours exposée sous "image".
+const sidebarPartner = `
+  _type == "reference" => @->{
+    ...,
+    "image": imageCover{
+      ${imageAsset}
+    }
+  },
+  _type == "keyVal" => {
+    ...,
+    "image": image{
+      ${imageAsset}
+    }
+  }
+`;
+
 export const textSidebarUI = `
   _type == "textSidebarUI" => {
     ...,
@@ -91,50 +109,9 @@ export const textSidebarUI = `
     },
     sidebar{
       commissariat,
-      coProduction[]{
-        _type == "reference" => @->{
-          ...,
-          imageCover{
-            ${imageAsset}
-          }
-        },
-        _type == "keyVal" => {
-          ...,
-           image{
-            ${imageAsset}
-          }
-        }
-      },
-
-      // keyVal inline OU référence à un partenaire (cf. studio sidebarGenerique)
-      partenaires[]{
-        _type == "reference" => @->{
-          ...,
-          "image": imageCover{
-            ${imageAsset}
-          }
-        },
-        _type == "keyVal" => {
-          ...,
-          "image": image{
-            ${imageAsset}
-          }
-        }
-      },
-      partenairesMedia[]{
-        _type == "reference" => @->{
-          ...,
-          "image": imageCover{
-            ${imageAsset}
-          }
-        },
-        _type == "keyVal" => {
-          ...,
-          "image": image{
-            ${imageAsset}
-          }
-        }
-      },
+      coProduction[]{ ${sidebarPartner} },
+      partenaires[]{ ${sidebarPartner} },
+      partenairesMedia[]{ ${sidebarPartner} },
       products[]->{
         ${cardRefProduct},
         exhibition->{
