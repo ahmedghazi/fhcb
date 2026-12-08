@@ -616,7 +616,7 @@ export async function syncProducts(
   });
   const client = getSanityClient();
   const artists: ArtistRef[] = await client.fetch(
-    `*[_type == "artist" && defined(name)]{ _id, name }`,
+    `*[_type == "artist" && defined(name) && !(_id in path("drafts.**"))]{ _id, name }`,
   );
 
   // Upsert all tagProduct documents for unique collections across all products
@@ -703,7 +703,7 @@ export async function syncProduct(shopifyId: string): Promise<{
   }
 
   const artists: ArtistRef[] = await client.fetch(
-    `*[_type == "artist" && defined(name)]{ _id, name }`,
+    `*[_type == "artist" && defined(name) && !(_id in path("drafts.**"))]{ _id, name }`,
   );
 
   const { base, locale } = await fetchShopifyProduct(shopifyId);

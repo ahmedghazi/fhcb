@@ -32,14 +32,14 @@ const matchesSearch = (
     if (field === "tags") {
       return (
         item.tags?.some((t: any) =>
-          localize(t.title, locale).toLowerCase().includes(lower),
+          localize(t?.title, locale).toLowerCase().includes(lower),
         ) ?? false
       );
     }
     if (field === "artists") {
       const matchesArtistRef =
         item.artists?.some((a: any) =>
-          String(a.last_name ?? a.name ?? "")
+          String(a?.last_name ?? a?.name ?? "")
             .toLowerCase()
             .includes(lower),
         ) ?? false;
@@ -71,7 +71,7 @@ const matchesArtist = (item: any, id: string): boolean => {
       (n) => n.toLowerCase() === name,
     );
   }
-  return item.artists?.some((a: any) => a._id === id) ?? false;
+  return item.artists?.some((a: any) => a?._id === id) ?? false;
 };
 
 export const applyFilters = <T extends Record<string, any>>(
@@ -139,10 +139,10 @@ export const applyFilters = <T extends Record<string, any>>(
             return matchesArtist(item, id);
           }
           if (def.filterKey === "tag") {
-            return item.tags?.some((t: any) => t._id === id) ?? false;
+            return item.tags?.some((t: any) => t?._id === id) ?? false;
           }
           if (def.filterKey === "tagProduct") {
-            return item.tagsProduct?.some((t: any) => t._id === id) ?? false;
+            return item.tagsProduct?.some((t: any) => t?._id === id) ?? false;
           }
           if (def.filterKey === "chercheur") {
             return item.chercheur?._id === id;
@@ -150,7 +150,7 @@ export const applyFilters = <T extends Record<string, any>>(
           if (def.filterKey === "language") {
             return (
               item.variants?.some((v: any) =>
-                v.selectedOptions?.some(
+                v?.selectedOptions?.some(
                   (o: any) =>
                     isLanguageOptionName(o.name) &&
                     o.value &&
@@ -171,7 +171,7 @@ export const applyFilters = <T extends Record<string, any>>(
             return matchesArtist(item, id);
           }
           if (def.filterKey === "tag") {
-            return item.tags?.some((t: any) => t._id === id) ?? false;
+            return item.tags?.some((t: any) => t?._id === id) ?? false;
           }
           if (def.filterKey === "chercheur") {
             return item.chercheur?._id === id;
@@ -190,7 +190,7 @@ export const applyFilters = <T extends Record<string, any>>(
             return matchesArtist(item, id);
           }
           if (def.filterKey === "tag") {
-            return item.tags?.some((t: any) => t._id === id) ?? false;
+            return item.tags?.some((t: any) => t?._id === id) ?? false;
           }
           if (def.filterKey === "chercheur") {
             return item.chercheur?._id === id;
