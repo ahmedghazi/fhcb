@@ -51,9 +51,9 @@ export async function POST(req: Request) {
   const emailSubject = subject
     ? `[FHCB] ${subject}`
     : "[FHCB] Nouveau message du formulaire de contact";
-  console.log(emailSubject);
-  console.log(to);
-  console.log(emailSubject);
+  // console.log(emailSubject);
+  // console.log(to);
+  // console.log(emailSubject);
   try {
     await transporter.sendMail({
       from: process.env.SMTP_FROM ?? process.env.SMTP_USER,

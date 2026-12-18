@@ -46,7 +46,7 @@ const ModuleFormUI = ({ input }: Props) => {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          to: selectedSubject?.to + ",hello@ahmedghazi.com",
+          to: selectedSubject?.to,
           subject: selectedSubjectTitle,
           data,
         }),
